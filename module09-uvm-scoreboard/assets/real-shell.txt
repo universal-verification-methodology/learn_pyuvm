@@ -1,0 +1,41 @@
+# real shell session (Track A)
+
+$ pwd
+/mnt/d/proj/designs/learning/courses/learn_pyuvm/module09-uvm-scoreboard/examples/scoreboard_sketch
+
+$ ls -la
+total 4
+drwxrwxrwx 1 yongfu yongfu 4096 Jul 21 01:45 .
+drwxrwxrwx 1 yongfu yongfu 4096 Jul 21 01:45 ..
+-rwxrwxrwx 1 yongfu yongfu 1017 Jul 21 01:45 scoreboard_compare.py
+
+$ sed -n "1,18p" scoreboard_compare.py
+# UVM / pyuvm scoreboard literacy (not a live sim run)
+#
+#   predict  → expect queue
+#   observe  → actual queue (monitor analysis)
+#   compare  → pop fronts; PASS if equal, FAIL if differ
+#   orphans  → leftovers at end of test (usually bugs)
+#
+# Multi-agent (paired): UART + SPI monitors fan into one shared scoreboard
+
+def compare(expect, actual):
+    if not expect and not actual:
+        return "empty"
+    if not expect:
+        return "orphan actual"
+    if not actual:
+        return "orphan expect"
+    e, a = expect[0], actual[0]
+    return "PASS" if e == a else "FAIL"
+
+$ python3 scoreboard_compare.py
+scoreboard
+------------------------------------------------
+expect: ['0xA5']
+actual: ['0xA5']
+compare → PASS
+------------------------------------------------
+multi-agent: UART+SPI analysis → shared sb
+starter: match 0xA5
+DONE

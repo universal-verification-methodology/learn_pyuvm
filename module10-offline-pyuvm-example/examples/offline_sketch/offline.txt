@@ -1,0 +1,17 @@
+# Offline pyuvm / cocotb run — Track A only
+#
+# Goal: leave the browser and run one real example from the legacy course.
+#
+# Typical flow:
+#   1. Open courses/learn_uvm_pyuvm
+#   2. export PATH="$PWD/.venv/bin:$PATH"  (or source .venv/bin/activate)
+#   3. cd module1/tests/cocotb_tests
+#   4. make SIM=verilator TEST=test_and_gate
+#
+# If cocotb-config is found but fails to run, rewrite .venv/bin shebangs
+# to this tree (venv was moved). Makefile uses cocotb 2.x VERILOG_SOURCES.
+#
+# Record: working directory, command line, pass/fail line.
+# Browser sketches are literacy; this module is the live toolchain.
+
+Starter target: module1 cocotb and_gate (Verilator).

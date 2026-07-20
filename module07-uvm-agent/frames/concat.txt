@@ -1,0 +1,15 @@
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module07-uvm-agent/frames/slide-1.png'
+duration 28.128
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module07-uvm-agent/frames/slide-2.png'
+duration 40.68
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module07-uvm-agent/frames/slide-3.png'
+duration 35.784
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module07-uvm-agent/frames/slide-4.png'
+duration 22.936
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module07-uvm-agent/frames/slide-5.png'
+duration 5.0
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module07-uvm-agent/frames/slide-6.png'
+duration 26.952
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module07-uvm-agent/frames/slide-7.png'
+duration 26.448
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module07-uvm-agent/frames/slide-7.png'

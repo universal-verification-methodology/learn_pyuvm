@@ -1,0 +1,15 @@
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module10-offline-pyuvm-example/frames/slide-1.png'
+duration 25.08
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module10-offline-pyuvm-example/frames/slide-2.png'
+duration 27.792
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module10-offline-pyuvm-example/frames/slide-3.png'
+duration 30.912
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module10-offline-pyuvm-example/frames/slide-4.png'
+duration 29.992
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module10-offline-pyuvm-example/frames/slide-5.png'
+duration 5.0
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module10-offline-pyuvm-example/frames/slide-6.png'
+duration 31.944
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module10-offline-pyuvm-example/frames/slide-7.png'
+duration 19.728
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module10-offline-pyuvm-example/frames/slide-7.png'

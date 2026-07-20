@@ -1,0 +1,53 @@
+{
+  "module": "module01-python-async-tb",
+  "title": "Async TB check",
+  "passing_score": 0.67,
+  "items": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "prompt": "In cocotb, a time-advancing test body should be…",
+      "choices": [
+        "A plain def that calls sleep",
+        "An async def coroutine that can await triggers",
+        "A SystemVerilog initial block only",
+        "A Makefile target with no Python"
+      ],
+      "answer": 1,
+      "explain": "async def marks a coroutine; await suspends until a trigger resumes it."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "What does await Timer(...) do in a cocotb-style test?",
+      "choices": [
+        "Compiles the DUT RTL",
+        "Suspends the coroutine until the timer trigger fires",
+        "Registers the test with pytest only",
+        "Deletes the test decorator"
+      ],
+      "answer": 1,
+      "explain": "await yields until the trigger resumes you—that is how sim time advances from Python."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "prompt": "A plain def can await cocotb triggers the same way as async def.",
+      "answer": false,
+      "explain": "Plain def is not a coroutine; cocotb-style tests need async def."
+    },
+    {
+      "id": "q4",
+      "type": "multiple_choice",
+      "prompt": "@cocotb.test() primarily…",
+      "choices": [
+        "Synthesizes the DUT",
+        "Registers the coroutine as a runnable cocotb test entry",
+        "Replaces await with busy-wait loops",
+        "Turns Python into SystemVerilog"
+      ],
+      "answer": 1,
+      "explain": "The decorator registers the async test so the runner can execute it."
+    }
+  ]
+}

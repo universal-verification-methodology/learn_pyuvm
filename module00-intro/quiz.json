@@ -1,0 +1,53 @@
+{
+  "module": "module00-intro",
+  "title": "Welcome check",
+  "passing_score": 0.67,
+  "items": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "prompt": "Track A in this course means practice with…",
+      "choices": [
+        "Only the browser tools page",
+        "Real cocotb / pyuvm with local Python and a simulator",
+        "PowerPoint slides only",
+        "SystemVerilog Accellera UVM only"
+      ],
+      "answer": 1,
+      "explain": "Track A is the real Python TB path—cocotb/pyuvm runs you keep."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Track B browser labs are mainly for…",
+      "choices": [
+        "Replacing cocotb in production",
+        "Concept sketches and quick literacy feedback",
+        "Installing Verilator automatically",
+        "Editing the IEEE UVM standard"
+      ],
+      "answer": 1,
+      "explain": "Track B builds intuition in the browser; full fidelity stays on Track A."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "prompt": "This course’s primary path is SystemVerilog UVM 2017, not Python.",
+      "answer": false,
+      "explain": "learn_pyuvm is cocotb → pyuvm; SystemVerilog UVM 2017 is learn_uvm2017."
+    },
+    {
+      "id": "q4",
+      "type": "multiple_choice",
+      "prompt": "A good first rhythm for a lab module is…",
+      "choices": [
+        "Skip the README and only watch video",
+        "Browser sketch for the idea, then a real Python run when ready",
+        "Only copy code without a checklist",
+        "Start with multi-agent scoreboards"
+      ],
+      "answer": 1,
+      "explain": "Browser first for intuition, then real cocotb/pyuvm for fidelity."
+    }
+  ]
+}

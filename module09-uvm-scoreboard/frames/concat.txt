@@ -1,0 +1,15 @@
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module09-uvm-scoreboard/frames/slide-1.png'
+duration 31.896
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module09-uvm-scoreboard/frames/slide-2.png'
+duration 31.32
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module09-uvm-scoreboard/frames/slide-3.png'
+duration 29.496
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module09-uvm-scoreboard/frames/slide-4.png'
+duration 22.864
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module09-uvm-scoreboard/frames/slide-5.png'
+duration 5.0
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module09-uvm-scoreboard/frames/slide-6.png'
+duration 28.176
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module09-uvm-scoreboard/frames/slide-7.png'
+duration 22.944
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module09-uvm-scoreboard/frames/slide-7.png'

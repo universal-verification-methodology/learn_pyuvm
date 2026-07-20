@@ -1,0 +1,40 @@
+# real shell session (Track A)
+
+$ pwd
+/mnt/d/proj/designs/learning/courses/learn_pyuvm/module06-uvm-factory/examples/factory_sketch
+
+$ ls -la
+total 4
+drwxrwxrwx 1 yongfu yongfu 4096 Jul 21 01:38 .
+drwxrwxrwx 1 yongfu yongfu 4096 Jul 21 01:38 ..
+-rwxrwxrwx 1 yongfu yongfu 1211 Jul 21 01:38 factory_override.py
+
+$ sed -n "1,18p" factory_override.py
+# UVM / pyuvm factory literacy (not a live sim run)
+#
+# Shared idea with SV UVM: create via factory so overrides can swap types.
+#
+#   create(requested)           → constructed type (maybe overridden)
+#   type override               → everywhere: base → alternate
+#   instance override           → one hierarchy path; wins over type
+#
+# Starter story: create(base_driver) → error_driver via type override
+
+REQUESTED = "base_driver"
+TYPE_OVERRIDES = {"base_driver": "error_driver"}
+INST_OVERRIDES = {}  # path → (from, to)
+
+
+def create(requested: str, path: str = "env.agent.drv") -> str:
+    if path in INST_OVERRIDES:
+        frm, to = INST_OVERRIDES[path]
+
+$ python3 factory_override.py
+UVM / pyuvm factory
+------------------------------------------------
+requested:   base_driver
+type override: base_driver → error_driver
+create(...) → constructed: error_driver
+------------------------------------------------
+starter: type override driver
+DONE

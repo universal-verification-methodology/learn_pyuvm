@@ -1,0 +1,53 @@
+{
+  "module": "module05-uvm-phases",
+  "title": "Phases check",
+  "passing_score": 0.67,
+  "items": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "prompt": "build_phase is mainly for…",
+      "choices": [
+        "Driving pins and awaiting edges",
+        "Constructing the component tree",
+        "Printing the final error summary only",
+        "Dropping all objections"
+      ],
+      "answer": 1,
+      "explain": "Build constructs (and configures) components—typically top-down."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Objections in run_phase…",
+      "choices": [
+        "Are ignored in pyuvm",
+        "Keep run alive until they are dropped",
+        "Replace the need for a scoreboard",
+        "Only apply during build_phase"
+      ],
+      "answer": 1,
+      "explain": "Raise while work continues; when all drop, run can end."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "prompt": "connect_phase usually wires ports after the component tree already exists.",
+      "answer": true,
+      "explain": "Connect is bottom-up wiring once build has constructed the tree."
+    },
+    {
+      "id": "q4",
+      "type": "multiple_choice",
+      "prompt": "The shared phase spine taught here is…",
+      "choices": [
+        "Python-only and unused in SystemVerilog UVM",
+        "The same schedule idea in pyuvm and SV UVM (build→report)",
+        "Only a Makefile convention",
+        "Replaced by RisingEdge forever loops"
+      ],
+      "answer": 1,
+      "explain": "This is a shared literacy sketch—same jobs on both language paths."
+    }
+  ]
+}

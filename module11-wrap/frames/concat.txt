@@ -1,0 +1,15 @@
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module11-wrap/frames/slide-1.png'
+duration 25.08
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module11-wrap/frames/slide-2.png'
+duration 31.2
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module11-wrap/frames/slide-3.png'
+duration 30.336
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module11-wrap/frames/slide-4.png'
+duration 21.624
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module11-wrap/frames/slide-5.png'
+duration 30.48
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module11-wrap/frames/slide-6.png'
+duration 30.12
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module11-wrap/frames/slide-7.png'
+duration 20.352
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module11-wrap/frames/slide-7.png'

@@ -1,0 +1,37 @@
+# real shell session (Track A)
+
+$ pwd
+/mnt/d/proj/designs/learning/courses/learn_pyuvm/module03-cocotb-dut-handle/examples/dut_sketch
+
+$ ls -la
+total 4
+drwxrwxrwx 1 yongfu yongfu 4096 Jul 21 01:21 .
+drwxrwxrwx 1 yongfu yongfu 4096 Jul 21 01:21 ..
+-rwxrwxrwx 1 yongfu yongfu 1536 Jul 21 01:21 dut_handle_demo.py
+
+$ sed -n "1,18p" dut_handle_demo.py
+# cocotb DUT handle literacy (not a live simulator run)
+#
+# Real cocotb looks like:
+#
+#   await RisingEdge(dut.clk)
+#   dut.uart.txd.value = 0    # poke
+#   bit = int(dut.uart.txd.value)  # peek
+#   # dut.uart.ghost  → AttributeError if path missing
+#
+# Hierarchy: dut.<inst>.<signal> mirrors the design tree.
+# .value is the pin/register payload — assign to poke, read to peek.
+
+
+class Signal:
+    def __init__(self, value: object) -> None:
+        self.value = value
+
+
+
+$ python3 dut_handle_demo.py
+resolve dut.uart.txd
+peek .value → 1
+poke .value = 0 → now 0
+dut.uart.ghost → AttributeError (missing path)
+DONE

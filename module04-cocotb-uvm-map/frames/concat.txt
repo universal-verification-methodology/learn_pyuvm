@@ -1,0 +1,15 @@
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module04-cocotb-uvm-map/frames/slide-1.png'
+duration 24.288
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module04-cocotb-uvm-map/frames/slide-2.png'
+duration 37.56
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module04-cocotb-uvm-map/frames/slide-3.png'
+duration 24.024
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module04-cocotb-uvm-map/frames/slide-4.png'
+duration 26.032
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module04-cocotb-uvm-map/frames/slide-5.png'
+duration 5.0
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module04-cocotb-uvm-map/frames/slide-6.png'
+duration 29.736
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module04-cocotb-uvm-map/frames/slide-7.png'
+duration 22.2
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module04-cocotb-uvm-map/frames/slide-7.png'

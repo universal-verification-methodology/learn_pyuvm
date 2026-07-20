@@ -1,0 +1,53 @@
+{
+  "module": "module03-cocotb-dut-handle",
+  "title": "DUT handle check",
+  "passing_score": 0.67,
+  "items": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "prompt": "In a cocotb test, dut is…",
+      "choices": [
+        "A Makefile variable only",
+        "The hierarchy root handle from the simulator",
+        "Always a plain Python int",
+        "The UVM factory singleton"
+      ],
+      "answer": 1,
+      "explain": "dut is the top handle; attribute dots walk the design tree."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "dut.uart.txd.value = 0 typically…",
+      "choices": [
+        "Deletes the uart instance",
+        "Pokes (writes) the txd signal",
+        "Registers a new @cocotb.test",
+        "Waits for RisingEdge automatically"
+      ],
+      "answer": 1,
+      "explain": "Assigning .value pokes; reading .value peeks."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "prompt": "A missing hierarchy name like dut.uart.ghost usually raises AttributeError.",
+      "answer": true,
+      "explain": "Bad paths fail loudly; there is no silent None for a mistyped signal."
+    },
+    {
+      "id": "q4",
+      "type": "multiple_choice",
+      "prompt": "Attribute dots in dut.core.regs.r0…",
+      "choices": [
+        "Are ignored; only the last name matters",
+        "Walk nested instances until the leaf signal",
+        "Compile the DUT RTL",
+        "Mean relative filesystem paths"
+      ],
+      "answer": 1,
+      "explain": "Each dot step descends the hierarchy the same way."
+    }
+  ]
+}

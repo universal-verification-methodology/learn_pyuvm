@@ -1,0 +1,44 @@
+# real shell session (Track A)
+
+$ pwd
+/mnt/d/proj/designs/learning/courses/learn_pyuvm/module02-cocotb-triggers/examples/triggers_sketch
+
+$ ls -la
+total 4
+drwxrwxrwx 1 yongfu yongfu 4096 Jul 21 01:19 .
+drwxrwxrwx 1 yongfu yongfu 4096 Jul 21 01:19 ..
+-rwxrwxrwx 1 yongfu yongfu 1746 Jul 21 01:19 trigger_timeline.py
+
+$ sed -n "1,22p" trigger_timeline.py
+# cocotb triggers literacy — await kinds (not a live simulator run)
+#
+# Real cocotb looks like:
+#
+#   from cocotb.triggers import RisingEdge, Timer, First, Combine
+#
+#   await RisingEdge(dut.clk)          # next 0→1
+#   await Timer(25, units="ns")        # delay (no edge)
+#   await First(RisingEdge(dut.clk), Timer(40, units="ns"))
+#   await Combine(RisingEdge(dut.clk), Timer(25, units="ns"))
+#
+# RisingEdge → pin edge event
+# Timer      → time delay
+# First      → earliest wins
+# Combine    → wait for all
+
+import asyncio
+
+
+async def rising_edge_demo() -> None:
+    """Stand-in for await RisingEdge(clk) firing at t≈10."""
+    print("await RisingEdge(clk) — suspend")
+
+$ python3 trigger_timeline.py
+enter trigger demos
+await RisingEdge(clk) — suspend
+resume @ t=10 (clk rose)
+await Timer(25) — suspend
+resume @ t=25 (timer)
+await First(RisingEdge, Timer(40)) — suspend
+resume — RisingEdge wins (earliest)
+DONE

@@ -1,0 +1,15 @@
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module01-python-async-tb/frames/slide-1.png'
+duration 21.936
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module01-python-async-tb/frames/slide-2.png'
+duration 32.496
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module01-python-async-tb/frames/slide-3.png'
+duration 32.256
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module01-python-async-tb/frames/slide-4.png'
+duration 23.632
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module01-python-async-tb/frames/slide-5.png'
+duration 5.0
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module01-python-async-tb/frames/slide-6.png'
+duration 25.416
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module01-python-async-tb/frames/slide-7.png'
+duration 21.144
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module01-python-async-tb/frames/slide-7.png'

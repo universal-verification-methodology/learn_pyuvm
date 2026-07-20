@@ -1,0 +1,52 @@
+# real shell session (Track A)
+
+$ pwd
+/mnt/d/proj/designs/learning/courses/learn_pyuvm/module04-cocotb-uvm-map/examples/role_map_sketch
+
+$ ls -la
+total 4
+drwxrwxrwx 1 yongfu yongfu 4096 Jul 21 01:32 .
+drwxrwxrwx 1 yongfu yongfu 4096 Jul 21 01:32 ..
+-rwxrwxrwx 1 yongfu yongfu 1265 Jul 21 01:32 role_map.py
+
+$ sed -n "1,20p" role_map.py
+# cocotb / pyuvm ↔ SV UVM role map (literacy — not a live sim run)
+#
+# Plain cocotb  = async Python TB (triggers, dut handles, asserts)
+# pyuvm         = UVM-like components in Python on top of cocotb
+# SV UVM        = Accellera class library in SystemVerilog
+#
+# Rough map:
+#   @cocotb.test / MODULE     ↔  uvm_test + +UVM_TESTNAME
+#   await RisingEdge/Timer    ↔  @posedge / #delay
+#   dut.signal                ↔  virtual interface
+#   Python assigns / pyuvm drv↔  uvm_driver + vif
+#   pyuvm agent               ↔  uvm_agent
+#   assert / scoreboard       ↔  uvm scoreboard
+
+PAIRS = [
+    ("dut.signal", "vif / hierarchical"),
+    ("@cocotb.test / pyuvm test", "uvm_test + +UVM_TESTNAME"),
+    ("RisingEdge / Timer", "@posedge / #delay / wait"),
+    ("Python pin assigns / pyuvm driver", "uvm_driver + vif"),
+    ("pyuvm agent", "uvm_agent"),
+
+$ python3 role_map.py
+cocotb/pyuvm  ↔  SV UVM
+------------------------------------------------
+dut.signal
+  ↔  vif / hierarchical
+@cocotb.test / pyuvm test
+  ↔  uvm_test + +UVM_TESTNAME
+RisingEdge / Timer
+  ↔  @posedge / #delay / wait
+Python pin assigns / pyuvm driver
+  ↔  uvm_driver + vif
+pyuvm agent
+  ↔  uvm_agent
+assert / pyuvm scoreboard
+  ↔  uvm scoreboard
+------------------------------------------------
+starter focus: dut.signal ↔ vif
+mapped: dut
+DONE

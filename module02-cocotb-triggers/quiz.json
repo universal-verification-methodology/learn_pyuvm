@@ -1,0 +1,53 @@
+{
+  "module": "module02-cocotb-triggers",
+  "title": "Triggers check",
+  "passing_score": 0.67,
+  "items": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "prompt": "await RisingEdge(clk) resumes when…",
+      "choices": [
+        "Any timer expires, ignoring the clock",
+        "The next 0→1 transition on clk occurs",
+        "All listed triggers finish",
+        "The DUT finishes synthesis"
+      ],
+      "answer": 1,
+      "explain": "RisingEdge waits for the next rising edge on that pin."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "await First(A, B) means…",
+      "choices": [
+        "Wait until both A and B complete",
+        "Resume when the earliest of A or B completes",
+        "Always prefer Timer over RisingEdge",
+        "Register a new @cocotb.test"
+      ],
+      "answer": 1,
+      "explain": "First takes the earliest trigger; the others are cancelled."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "prompt": "await Timer(N) requires a clock edge before it can complete.",
+      "answer": false,
+      "explain": "Timer waits a duration; it does not need an edge."
+    },
+    {
+      "id": "q4",
+      "type": "multiple_choice",
+      "prompt": "await Combine(A, B) completes…",
+      "choices": [
+        "At the earlier of A or B",
+        "Only after both A and B have completed",
+        "Immediately with no suspension",
+        "Only if A is RisingEdge"
+      ],
+      "answer": 1,
+      "explain": "Combine waits for all listed triggers—latest finish time wins."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "module": "module10-offline-pyuvm-example",
+  "title": "Offline run check",
+  "passing_score": 0.67,
+  "items": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "prompt": "This offline module’s main practice surface is…",
+      "choices": [
+        "Only the browser tools index",
+        "A real cocotb/pyuvm Makefile run in the legacy course tree",
+        "Editing IEEE standards",
+        "PowerPoint alone"
+      ],
+      "answer": 1,
+      "explain": "Track A: activate venv, make with Verilator, read pass/fail."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "A good first offline target in the legacy tree is…",
+      "choices": [
+        "A full chip SoC farm",
+        "module1 cocotb and_gate (make SIM=verilator TEST=test_and_gate)",
+        "Only a PDF without a simulator",
+        "Skipping the Makefile entirely"
+      ],
+      "answer": 1,
+      "explain": "Small DUT + cocotb Makefile is the intended starter run."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "prompt": "Browser sketch PASS is the same as a real Verilator+cocotb pass.",
+      "answer": false,
+      "explain": "Sketches are literacy; offline needs a live compile and run."
+    },
+    {
+      "id": "q4",
+      "type": "multiple_choice",
+      "prompt": "Before make, you typically…",
+      "choices": [
+        "Delete Accellera UVM",
+        "Activate the legacy .venv so cocotb-config is available",
+        "Disable Verilator permanently",
+        "Only open the wrap module"
+      ],
+      "answer": 1,
+      "explain": "The course venv carries cocotb and pyuvm for the Makefile flow."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "module": "module06-uvm-factory",
+  "title": "Factory check",
+  "passing_score": 0.67,
+  "items": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "prompt": "A type override means…",
+      "choices": [
+        "Only one hierarchy path gets a different type",
+        "Everywhere: requested base type builds an alternate type",
+        "Objections stay raised forever",
+        "Plusargs are disabled"
+      ],
+      "answer": 1,
+      "explain": "Type override swaps the constructed type for every create of that requested type."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "When type and instance overrides both match a path…",
+      "choices": [
+        "Type override always wins",
+        "Instance override wins for that path",
+        "Neither applies",
+        "The factory raises AttributeError"
+      ],
+      "answer": 1,
+      "explain": "Instance overrides are path-specific and beat type overrides there."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "prompt": "Creating UVM components with a bare constructor skips factory override hooks.",
+      "answer": true,
+      "explain": "Factory create is what lets overrides swap the constructed type."
+    },
+    {
+      "id": "q4",
+      "type": "multiple_choice",
+      "prompt": "In the starter story, create(base_driver) with a type override to error_driver constructs…",
+      "choices": [
+        "base_driver unchanged",
+        "error_driver",
+        "uvm_test only",
+        "A Makefile target"
+      ],
+      "answer": 1,
+      "explain": "The requested type is base_driver; the factory builds error_driver."
+    }
+  ]
+}

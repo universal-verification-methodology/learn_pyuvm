@@ -1,0 +1,15 @@
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module08-uvm-configdb/frames/slide-1.png'
+duration 32.232
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module08-uvm-configdb/frames/slide-2.png'
+duration 40.128
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module08-uvm-configdb/frames/slide-3.png'
+duration 36.216
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module08-uvm-configdb/frames/slide-4.png'
+duration 23.968
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module08-uvm-configdb/frames/slide-5.png'
+duration 5.0
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module08-uvm-configdb/frames/slide-6.png'
+duration 27.696
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module08-uvm-configdb/frames/slide-7.png'
+duration 25.32
+file '/mnt/d/proj/designs/learning/courses/learn_pyuvm/module08-uvm-configdb/frames/slide-7.png'

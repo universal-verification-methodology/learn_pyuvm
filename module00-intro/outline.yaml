@@ -1,0 +1,76 @@
+title: Welcome to pyuvm
+footer: learn_pyuvm — intro
+slides:
+- type: title
+  title: Welcome to pyuvm
+  subtitle: Python can drive chips too
+  notes: 'Python can drive chips too. This short clip welcomes you to learn pyuvm—Python
+    verification that starts with cocotb and grows into pyuvm ideas mapped against
+    SystemVerilog UVM. You will see how the course is meant to be used, not every
+    API on day one. Two practice tracks share the same ideas: a real cocotb shell
+    and browser sketches.'
+- type: bullets
+  title: Why Python verification
+  bullets:
+  - Simulators still own time and the DUT
+  - What changes is the testbench language
+  - That path is practical when your team already lives in Python
+  - This course is cocotb into pyuvm
+  notes: 'Simulators still own time and the DUT. What changes is the testbench language:
+    async Python coroutines, triggers, and a DUT handle instead of a pure SystemVerilog
+    class hierarchy. That path is practical when your team already lives in Python,
+    or when you want a lighter on-ramp before—or beside—a full Accellera UVM farm.
+    This course is cocotb into pyuvm, not a replacement for the SystemVerilog UVM
+    twenty seventeen path.'
+- type: bullets
+  title: Two tracks, one idea
+  bullets:
+  - Every lab module offers two ways to practice
+  - The real cocotb track uses local Python with cocotb, pyuvm
+  - Shared UVM role diagrams, so you can build intuition without finishing every install
+    first
+  - You may do either track, or both
+  - The usual rhythm is browser first for the idea, then a real Python run for fidelity
+  notes: Every lab module offers two ways to practice. The real cocotb track uses
+    local Python with cocotb, pyuvm, and a simulator such as Verilator, so installs,
+    awaits, and Makefile runs feel like work you will keep. The browser lab track
+    uses interactive sketches on the learning platform—async test shape, triggers,
+    DUT handle, and shared UVM role diagrams—so you can build intuition without finishing
+    every install first. You may do either track, or both. The usual rhythm is browser
+    first for the idea, then a real Python run for fidelity.
+- type: bullets
+  title: Set up the real cocotb track
+  bullets:
+  - Install Python three, cocotb, and pyuvm
+  - Verilator is a common free simulator choice
+  - Open the legacy offline course tree linked from this repo, it holds runnable examples
+  - Confirm you can run one tiny cocotb or pyuvm test once
+  - Module ten in this course is the dedicated offline run
+  notes: Install Python three, cocotb, and pyuvm. Verilator is a common free simulator
+    choice; other tools work if your flow already has them. Open the legacy offline
+    course tree linked from this repo—it holds runnable examples. Confirm you can
+    run one tiny cocotb or pyuvm test once. Module ten in this course is the dedicated
+    offline run; you do not need a perfect farm on day one, only a path that works
+    on your machine.
+- type: image
+  title: Set up the browser lab track
+  image: assets/lab-tools-index.png
+  caption: Tools index on the platform
+  notes: 'From the monorepo, serve the platform folder with a simple local web server,
+    then open the tools index in your browser. Look for the Python and cocotb sketches—async
+    testbench, triggers, DUT handle, and the cocotb to UVM map—plus the shared UVM
+    sketches you will reuse later. If you prefer, use the published tools site instead.
+    Either way, open one sketch once so you know the layout: challenge panel, workspace,
+    and Check.'
+- type: bullets
+  title: How to move through modules
+  bullets:
+  - For each module
+  - This path stays with Python
+  - 'When you finish this intro checklist, continue to the first lab: Python async
+    testbench'
+  notes: 'For each module, read the README for the outcome, pick a track—or both—then
+    work the checklist and the short quiz when you are ready. SystemVerilog UVM twenty
+    seventeen—the sibling Accellera course—covers the same methodology in SystemVerilog;
+    this path stays with Python. When you finish this intro checklist, continue to
+    the first lab: Python async testbench.'

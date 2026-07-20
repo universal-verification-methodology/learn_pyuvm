@@ -1,0 +1,53 @@
+{
+  "module": "module04-cocotb-uvm-map",
+  "title": "Role map check",
+  "passing_score": 0.67,
+  "items": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "prompt": "In the role map, dut.signal on the Python side pairs best with…",
+      "choices": [
+        "+UVM_TESTNAME only",
+        "A virtual interface / hierarchical DUT handle",
+        "A coverage bin",
+        "A Makefile PHONY target"
+      ],
+      "answer": 1,
+      "explain": "Both sides need a handle into the DUT—Python dut vs SV vif."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "pyuvm is best described as…",
+      "choices": [
+        "A SystemVerilog Accellera replacement that removes cocotb",
+        "UVM-like components in Python built on top of cocotb",
+        "A waveform viewer only",
+        "A synthesis tool"
+      ],
+      "answer": 1,
+      "explain": "pyuvm mirrors UVM roles in Python while still using cocotb under the hood."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "prompt": "await RisingEdge / Timer is the Python cousin of SV @posedge / #delay style waiting.",
+      "answer": true,
+      "explain": "Time advances when you await a trigger—same job as SV event controls."
+    },
+    {
+      "id": "q4",
+      "type": "multiple_choice",
+      "prompt": "Plain cocotb pin assigns (dut.sig.value = …) map toward…",
+      "choices": [
+        "A UVM scoreboard only",
+        "A UVM driver driving pins via a vif (or a pyuvm driver)",
+        "Factory overrides only",
+        "Plusarg parsing only"
+      ],
+      "answer": 1,
+      "explain": "Stimulus pin wiggles live in a driver once you adopt UVM/pyuvm structure."
+    }
+  ]
+}

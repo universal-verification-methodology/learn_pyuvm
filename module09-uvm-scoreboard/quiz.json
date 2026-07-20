@@ -1,0 +1,53 @@
+{
+  "module": "module09-uvm-scoreboard",
+  "title": "Scoreboard check",
+  "passing_score": 0.67,
+  "items": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "prompt": "In a scoreboard, the expect queue holds…",
+      "choices": [
+        "Only factory overrides",
+        "Predicted / reference transactions",
+        "Plusargs only",
+        "Makefile targets"
+      ],
+      "answer": 1,
+      "explain": "Predict pushes expected beats; observe fills actual."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "An orphan expect usually means…",
+      "choices": [
+        "You predicted something that was never observed",
+        "Compare always PASSes",
+        "ConfigDB missed a vif",
+        "The agent is passive"
+      ],
+      "answer": 0,
+      "explain": "Leftover expect with no matching actual is typically a bug at end of test."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "prompt": "Multiple agents can fan their monitor analysis into one shared scoreboard.",
+      "answer": true,
+      "explain": "That is the multi-agent shared-sb pattern (UART+SPI starter)."
+    },
+    {
+      "id": "q4",
+      "type": "multiple_choice",
+      "prompt": "Starter compare with expect=[0xA5] and actual=[0xA5] should…",
+      "choices": [
+        "FAIL",
+        "PASS",
+        "Hang on an objection",
+        "Raise AttributeError"
+      ],
+      "answer": 1,
+      "explain": "Matching fronts compare to PASS."
+    }
+  ]
+}

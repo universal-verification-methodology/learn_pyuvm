@@ -1,0 +1,53 @@
+{
+  "module": "module07-uvm-agent",
+  "title": "Agent check",
+  "passing_score": 0.67,
+  "items": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "prompt": "An active UVM/pyuvm agent typically builds…",
+      "choices": [
+        "Monitor only",
+        "Sequencer, driver, and monitor",
+        "Scoreboard only",
+        "Factory overrides only"
+      ],
+      "answer": 1,
+      "explain": "Active agents include the drive path (sequencer + driver) plus a monitor."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "A passive agent means…",
+      "choices": [
+        "No monitor at all",
+        "Monitor on; no drive path (no sequencer/driver stimulus)",
+        "Two protocols in one agent",
+        "Objections are disabled"
+      ],
+      "answer": 1,
+      "explain": "Passive observes; it does not drive the interface."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "prompt": "Sequence flow for stimulus is roughly sequence → sequencer → driver → interface → DUT.",
+      "answer": true,
+      "explain": "That is the drive path the paired seq-flow sketch illustrates."
+    },
+    {
+      "id": "q4",
+      "type": "multiple_choice",
+      "prompt": "The monitor’s main job is to…",
+      "choices": [
+        "Replace the factory",
+        "Sample the interface and publish observed transactions",
+        "Raise objections in build_phase",
+        "Compile the DUT"
+      ],
+      "answer": 1,
+      "explain": "Monitor is the observe path; driver is the stimulate path."
+    }
+  ]
+}

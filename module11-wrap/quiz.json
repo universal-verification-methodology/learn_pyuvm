@@ -1,0 +1,53 @@
+{
+  "module": "module11-wrap",
+  "title": "pyuvm wrap check",
+  "passing_score": 0.67,
+  "items": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "prompt": "This wrap course’s primary practice language is…",
+      "choices": [
+        "Only SystemVerilog Accellera UVM",
+        "Python with cocotb / pyuvm (mapped to UVM ideas)",
+        "VHDL alone",
+        "PowerPoint without a simulator"
+      ],
+      "answer": 1,
+      "explain": "learn_pyuvm is cocotb → pyuvm; learn_uvm2017 is the SV Accellera sibling."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "Before claiming the path complete, you should have…",
+      "choices": [
+        "Only watched slides",
+        "Run at least one real offline cocotb/pyuvm example",
+        "Deleted the legacy course tree",
+        "Skipped every checklist"
+      ],
+      "answer": 1,
+      "explain": "Module 10 offline (or equivalent) gives a live pass/fail, not only browser literacy."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "prompt": "Browser UVM/cocotb sketches replace a real Verilator+cocotb run.",
+      "answer": false,
+      "explain": "Sketches are literacy; fidelity stays on Track A / offline make."
+    },
+    {
+      "id": "q4",
+      "type": "multiple_choice",
+      "prompt": "A good next step after this wrap is…",
+      "choices": [
+        "Ignore the syllabus ladder",
+        "learn_uvm2017, planning/management, or a protocol VIP path—matching your project",
+        "Only rewrite IEEE standards",
+        "Start over at module zero forever"
+      ],
+      "answer": 1,
+      "explain": "README points to uvm2017, planning, and protocol courses on the ladder."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "module": "module08-uvm-configdb",
+  "title": "ConfigDB & objections check",
+  "passing_score": 0.67,
+  "items": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "prompt": "ConfigDB get lookup typically…",
+      "choices": [
+        "Only searches sibling agents sideways",
+        "Walks the getter’s path upward until a matching set is found",
+        "Ignores field names",
+        "Runs only in report_phase"
+      ],
+      "answer": 1,
+      "explain": "Get walks the component, then parents, until a matching path+field hits."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "prompt": "When two sets match the same field, which wins?",
+      "choices": [
+        "The shortest path always",
+        "The longest (most specific) matching path",
+        "Neither — get always misses",
+        "Whoever set last in report_phase"
+      ],
+      "answer": 1,
+      "explain": "More specific hierarchy paths beat parent/generic sets."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "prompt": "Raising an objection in run keeps the phase open until matching drops bring the count to zero.",
+      "answer": true,
+      "explain": "total > 0 holds run; unbalanced raises are a common hang."
+    },
+    {
+      "id": "q4",
+      "type": "multiple_choice",
+      "prompt": "In the starter story, a vif set on env.agent is retrieved by…",
+      "choices": [
+        "env.agent.drv getting field vif (walk-up HIT)",
+        "A sibling agent1 driver automatically",
+        "report_phase only",
+        "Factory type overrides"
+      ],
+      "answer": 0,
+      "explain": "Driver under the agent walks up and finds the agent-path set."
+    }
+  ]
+}

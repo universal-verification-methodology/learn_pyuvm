@@ -1,0 +1,44 @@
+# real shell session (Track A)
+
+$ pwd
+/mnt/d/proj/designs/learning/courses/learn_pyuvm/module05-uvm-phases/examples/phases_sketch
+
+$ ls -la
+total 4
+drwxrwxrwx 1 yongfu yongfu 4096 Jul 21 01:35 .
+drwxrwxrwx 1 yongfu yongfu 4096 Jul 21 01:35 ..
+-rwxrwxrwx 1 yongfu yongfu 1126 Jul 21 01:35 phase_timeline.py
+
+$ sed -n "1,20p" phase_timeline.py
+# UVM / pyuvm phase spine (literacy — not a live sim run)
+#
+# Shared with SV UVM: same schedule, Python method names in pyuvm.
+#
+#   build_phase   — construct tree (top-down)
+#   connect_phase — wire TLM / vif (bottom-up)
+#   run_phase     — time advances; objections keep run alive
+#   check_phase   — scoreboards / self-checks
+#   report_phase  — summaries / error counts
+#
+# Objections: raise in run → work → drop; when all drop, run ends.
+
+PHASES = [
+    ("build_phase", "construct component tree (top-down)"),
+    ("connect_phase", "wire ports / vif (bottom-up)"),
+    ("run_phase", "stimulus + awaits; objections gate end"),
+    ("check_phase", "pass vs fail decisions"),
+    ("report_phase", "print summaries"),
+]
+
+
+$ python3 phase_timeline.py
+UVM / pyuvm phase spine
+----------------------------------------------------
+build_phase       construct component tree (top-down)
+connect_phase     wire ports / vif (bottom-up)
+run_phase         stimulus + awaits; objections gate end  ← HERE (objection raised)
+check_phase       pass vs fail decisions
+report_phase      print summaries
+----------------------------------------------------
+starter: run_phase + objection=1
+DONE

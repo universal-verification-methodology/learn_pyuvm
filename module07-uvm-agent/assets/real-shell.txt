@@ -1,0 +1,42 @@
+# real shell session (Track A)
+
+$ pwd
+/mnt/d/proj/designs/learning/courses/learn_pyuvm/module07-uvm-agent/examples/agent_sketch
+
+$ ls -la
+total 4
+drwxrwxrwx 1 yongfu yongfu 4096 Jul 21 01:40 .
+drwxrwxrwx 1 yongfu yongfu 4096 Jul 21 01:40 ..
+-rwxrwxrwx 1 yongfu yongfu  967 Jul 21 01:40 agent_anatomy.py
+
+$ sed -n "1,18p" agent_anatomy.py
+# UVM / pyuvm agent anatomy (literacy — not a live sim run)
+#
+# Agent = protocol unit around one interface
+#   ├── sequencer   (if active)  — sequences → seq_items → driver
+#   ├── driver      (if active)  — items → vif → DUT
+#   └── monitor     (always)     — vif → analysis port
+#
+# Active  = sequencer + driver + monitor
+# Passive = monitor only (observe, do not drive)
+#
+# Seq flow (sibling sketch): sequence → sequencer → driver → vif → DUT
+
+def main() -> None:
+    print("UVM / pyuvm agent")
+    print("-" * 48)
+    print("mode: ACTIVE")
+    print("  sequencer  — hand items to driver")
+    print("  driver     ← HERE (drive path)")
+
+$ python3 agent_anatomy.py
+UVM / pyuvm agent
+------------------------------------------------
+mode: ACTIVE
+  sequencer  — hand items to driver
+  driver     ← HERE (drive path)
+  monitor    — sample vif, publish
+------------------------------------------------
+seq flow: sequence → sequencer → driver → vif → DUT
+starter: active agent, driver selected
+DONE

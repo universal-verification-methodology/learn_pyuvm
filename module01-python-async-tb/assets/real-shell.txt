@@ -1,0 +1,38 @@
+# real shell session (Track A)
+
+$ pwd
+/mnt/d/proj/designs/learning/courses/learn_pyuvm/module01-python-async-tb/examples/async_sketch
+
+$ ls -la
+total 4
+drwxrwxrwx 1 yongfu yongfu 4096 Jul 21 01:14 .
+drwxrwxrwx 1 yongfu yongfu 4096 Jul 21 01:14 ..
+-rwxrwxrwx 1 yongfu yongfu  928 Jul 21 01:14 sketch_timeline.py
+
+$ sed -n "1,20p" sketch_timeline.py
+# Python async TB literacy — cocotb shape (not a live simulator run)
+#
+# Real cocotb looks like:
+#
+#   import cocotb
+#   from cocotb.triggers import Timer
+#
+#   @cocotb.test()
+#   async def test(dut):
+#       await Timer(10, units="ns")  # suspend → resume
+#       # … poke / peek dut …
+#
+# async def  → coroutine (can await)
+# await      → yield until a trigger fires (sim time can advance)
+# @cocotb.test() → register entry for the cocotb runner
+#
+# Plain def + await → not a cocotb test coroutine.
+
+import asyncio
+
+
+$ python3 sketch_timeline.py
+enter test
+await Timer(10) — suspend
+resume after Timer
+DONE

@@ -1,0 +1,40 @@
+# real shell session (Track A)
+
+$ pwd
+/mnt/d/proj/designs/learning/courses/learn_pyuvm/module08-uvm-configdb/examples/config_sketch
+
+$ ls -la
+total 4
+drwxrwxrwx 1 yongfu yongfu 4096 Jul 21 01:42 .
+drwxrwxrwx 1 yongfu yongfu 4096 Jul 21 01:42 ..
+-rwxrwxrwx 1 yongfu yongfu 1311 Jul 21 01:42 config_objections.py
+
+$ sed -n "1,18p" config_objections.py
+# UVM / pyuvm ConfigDB + objections (literacy — not a live sim run)
+#
+# ConfigDB: set(path, field, value) · get walks up until match
+#   Longer (more specific) path wins · field string must match
+#   Sibling agents do not see each other's sets
+#
+# Objections (paired sketch): raise in run → work → drop
+#   total > 0 keeps run open · all holders must drop
+
+DB = [("env.agent", "vif", "uart_vif")]
+
+
+def get(get_path: str, field: str):
+    parts = get_path.split(".") if get_path else []
+    candidates = []
+    for i in range(len(parts), -1, -1):
+        ctx = ".".join(parts[:i])
+        for path, f, val in DB:
+
+$ python3 config_objections.py
+ConfigDB
+------------------------------------------------
+set: env.agent / vif = uart_vif
+get env.agent.drv / vif → HIT uart_vif @env.agent
+------------------------------------------------
+objections (paired): raise → work → drop; total>0 keeps run
+starter: vif @ env.agent
+DONE
