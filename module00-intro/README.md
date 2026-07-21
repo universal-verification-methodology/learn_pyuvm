@@ -13,13 +13,13 @@
 | **A — Real cocotb/pyuvm** | Local Python + cocotb + pyuvm + Verilator (or other) | Fidelity, real DUT tests |
 | **B — Browser lab** | Conceptual sketches on the platform | Async / trigger / UVM-role diagrams |
 
-Legacy course: [`../learn_uvm_pyuvm/`](../learn_uvm_pyuvm/). Sibling SV path: **learn_uvm2017**.
+Offline example: [`../../learn_cocotb/examples/cocotb-hello/`](../../learn_cocotb/examples/cocotb-hello/). Sibling SV path: **learn_uvm2017**.
 
 > **Tooling note:** pyuvm-specific sketches (`python-async-tb`, `cocotb-triggers`, `cocotb-dut-handle`, `cocotb-uvm-map`) are **shipped**, plus shared UVM sketches. Optional literacy: [`tb-anatomy`](http://127.0.0.1:8080/tools/tb-anatomy/index.html), [`tb-vs-uvm-map`](http://127.0.0.1:8080/tools/tb-vs-uvm-map/index.html).
 
 ## Setup (Track A)
 
-1. Python 3 + cocotb + pyuvm (+ Verilator recommended) — see install scripts under [`../learn_uvm_pyuvm/`](../learn_uvm_pyuvm/).
+1. Python 3 + cocotb + pyuvm (+ Verilator recommended) — see install scripts under [`../../learn_cocotb/examples/cocotb-hello/`](../../learn_cocotb/examples/cocotb-hello/).
 2. Confirm you can run a tiny cocotb/pyuvm example from that repo.
 3. Open this repo at `courses/learn_pyuvm`.
 

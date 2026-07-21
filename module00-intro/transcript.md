@@ -18,7 +18,7 @@ Every lab module offers two ways to practice. The real cocotb track uses local P
 
 ## Slide 4 — Set up the real cocotb track
 
-Install Python three, cocotb, and pyuvm. Verilator is a common free simulator choice; other tools work if your flow already has them. Open the legacy offline course tree linked from this repo—it holds runnable examples. Confirm you can run one tiny cocotb or pyuvm test once. Module ten in this course is the dedicated offline run; you do not need a perfect farm on day one, only a path that works on your machine.
+Install Python three, cocotb, and pyuvm. Verilator is a common free simulator choice; other tools work if your flow already has them. Open the in-course hello linked from this repo—it holds runnable examples. Confirm you can run one tiny cocotb or pyuvm test once. Module ten in this course is the dedicated offline run; you do not need a perfect farm on day one, only a path that works on your machine.
 
 ## Slide 5 — Set up the browser lab track
 

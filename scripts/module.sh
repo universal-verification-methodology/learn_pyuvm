@@ -32,11 +32,11 @@ case "$ACTION" in
       "$python_bin" -c "import cocotb" 2>/dev/null && echo "[OK] cocotb import" || echo "[INFO] cocotb not importable"
       "$python_bin" -c "import pyuvm" 2>/dev/null && echo "[OK] pyuvm import" || echo "[INFO] pyuvm not importable"
     fi
-    LEGACY="$(cd "$ROOT/.." && pwd)/learn_uvm_pyuvm"
-    if [[ -d "$LEGACY" ]]; then
-      echo "[OK] legacy course present: $LEGACY"
+    HELLO="$(cd "$ROOT/.." && pwd)/learn_cocotb/examples/cocotb-hello"
+    if [[ -d "$HELLO" ]]; then
+      echo "[OK] cocotb-hello: $HELLO"
     else
-      echo "[INFO] legacy learn_uvm_pyuvm not checked out"
+      echo "[INFO] learn_cocotb/examples/cocotb-hello missing"
     fi
     [[ -f "$MOD_DIR/EXAMPLES.md" ]] && echo "[OK] EXAMPLES.md"
     [[ -f "$MOD_DIR/CHECKLIST.md" ]] && echo "[OK] CHECKLIST.md"

@@ -4,7 +4,7 @@
 
 - [ ] Python + cocotb/pyuvm install attempted (or noted why deferred)
 - [ ] Opened this repo at `courses/learn_pyuvm`
-- [ ] Peeked at [`../learn_uvm_pyuvm/`](../learn_uvm_pyuvm/)
+- [ ] Peeked at [`../../learn_cocotb/examples/cocotb-hello/`](../../learn_cocotb/examples/cocotb-hello/)
 - [ ] Opened optional literacy: `tb-anatomy` and/or `tb-vs-uvm-map`
 
 ## Mindset

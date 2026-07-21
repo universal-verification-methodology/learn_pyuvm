@@ -21,7 +21,7 @@ python3 sketch_timeline.py
 
 1. Restate why a cocotb test is **`async def`** and what **`await`** does in one sentence each.
 2. Sketch `@cocotb.test()` + one `await Timer(...)` on paper, then mark enter → suspend → resume → DONE.
-3. Point to a real `@cocotb.test` in [`../learn_uvm_pyuvm/module1/tests/cocotb_tests/`](../learn_uvm_pyuvm/module1/tests/cocotb_tests/) if that tree is available.
+3. Point to a real `@cocotb.test` in [`../../learn_cocotb/examples/cocotb-hello/module1/tests/cocotb_tests/`](../../learn_cocotb/examples/cocotb-hello/module1/tests/cocotb_tests/) if that tree is available.
 
 ## Stretch (optional)
 

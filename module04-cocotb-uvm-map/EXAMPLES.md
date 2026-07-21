@@ -21,7 +21,7 @@ python3 role_map.py
 
 1. Restate how **cocotb**, **pyuvm**, and **SV UVM** relate in one sentence.
 2. Pick three roles (e.g. DUT handle, await, agent) and name the SV UVM cousin for each.
-3. Optional: peek at [`../learn_uvm_pyuvm/`](../learn_uvm_pyuvm/) for a matching example.
+3. Optional: peek at [`../../learn_cocotb/examples/cocotb-hello/`](../../learn_cocotb/examples/cocotb-hello/) for a matching example.
 
 ## Stretch
 

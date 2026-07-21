@@ -13,7 +13,7 @@ After this module you can explain and practice the ideas taught by **`uvm-phases
 ### Track A — Real cocotb/pyuvm (hands-on)
 
 1. Open [EXAMPLES.md](EXAMPLES.md) and work the prompts.
-2. Complete [CHECKLIST.md](CHECKLIST.md); use [`../learn_uvm_pyuvm/`](../learn_uvm_pyuvm/) when helpful.
+2. Complete [CHECKLIST.md](CHECKLIST.md); use [`../../learn_cocotb/examples/cocotb-hello/`](../../learn_cocotb/examples/cocotb-hello/) when helpful.
 3. Optional self-check: `./scripts/module.sh 05 --check` (from course root).
 
 ### Track B — Browser lab (online)

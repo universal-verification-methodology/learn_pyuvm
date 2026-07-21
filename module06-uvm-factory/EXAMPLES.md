@@ -21,7 +21,7 @@ python3 factory_override.py
 
 1. Restate **requested vs constructed** type in one sentence.
 2. Contrast **type override** vs **instance override** in one sentence each.
-3. Optional: peek at factory / override usage in [`../learn_uvm_pyuvm/`](../learn_uvm_pyuvm/) if available.
+3. Optional: peek at factory / override usage in [`../../learn_cocotb/examples/cocotb-hello/`](../../learn_cocotb/examples/cocotb-hello/) if available.
 
 ## Stretch
 

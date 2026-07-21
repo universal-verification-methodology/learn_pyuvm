@@ -21,7 +21,7 @@ python3 agent_anatomy.py
 
 1. Restate **sequencer / driver / monitor** in one sentence each.
 2. Contrast **active** vs **passive** agent in one sentence.
-3. Optional: peek at an agent in [`../learn_uvm_pyuvm/`](../learn_uvm_pyuvm/) if available.
+3. Optional: peek at an agent in [`../../learn_cocotb/examples/cocotb-hello/`](../../learn_cocotb/examples/cocotb-hello/) if available.
 
 ## Stretch
 

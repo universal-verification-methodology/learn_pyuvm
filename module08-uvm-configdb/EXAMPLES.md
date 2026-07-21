@@ -21,7 +21,7 @@ python3 config_objections.py
 
 1. Restate **set / get / walk-up / specificity** in one sentence each.
 2. Explain why an **objection** must be dropped for run to end.
-3. Optional: peek at ConfigDB / objection usage in [`../learn_uvm_pyuvm/`](../learn_uvm_pyuvm/) if available.
+3. Optional: peek at ConfigDB / objection usage in [`../../learn_cocotb/examples/cocotb-hello/`](../../learn_cocotb/examples/cocotb-hello/) if available.
 
 ## Stretch
 

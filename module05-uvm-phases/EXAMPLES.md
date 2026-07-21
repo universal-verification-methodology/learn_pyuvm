@@ -21,7 +21,7 @@ python3 phase_timeline.py
 
 1. Restate **build / connect / run / check / report** in one sentence each.
 2. Explain why an **objection** in `run_phase` keeps the test alive.
-3. Optional: peek at a `run_phase` in [`../learn_uvm_pyuvm/`](../learn_uvm_pyuvm/) if available.
+3. Optional: peek at a `run_phase` in [`../../learn_cocotb/examples/cocotb-hello/`](../../learn_cocotb/examples/cocotb-hello/) if available.
 
 ## Stretch
 

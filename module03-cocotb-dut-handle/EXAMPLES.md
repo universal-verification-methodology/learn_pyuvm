@@ -21,7 +21,7 @@ python3 dut_handle_demo.py
 
 1. Restate what **`dut`** is and how **`dut.uart.txd.value`** peeks/pokes in one sentence each.
 2. Sketch a tiny hierarchy (top → uart → txd/rxd) and mark one missing path that would raise AttributeError.
-3. Point to `dut.…` poke/peek usage in [`../learn_uvm_pyuvm/module1/tests/cocotb_tests/`](../learn_uvm_pyuvm/module1/tests/cocotb_tests/) if that tree is available.
+3. Point to `dut.…` poke/peek usage in [`../../learn_cocotb/examples/cocotb-hello/module1/tests/cocotb_tests/`](../../learn_cocotb/examples/cocotb-hello/module1/tests/cocotb_tests/) if that tree is available.
 
 ## Stretch (optional)
 

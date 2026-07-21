@@ -21,7 +21,7 @@ python3 scoreboard_compare.py
 
 1. Restate **expect vs actual** and what an **orphan** means in one sentence each.
 2. Sketch predict → expect and observe → actual into one compare.
-3. Optional: peek at a scoreboard in [`../learn_uvm_pyuvm/`](../learn_uvm_pyuvm/) if available.
+3. Optional: peek at a scoreboard in [`../../learn_cocotb/examples/cocotb-hello/`](../../learn_cocotb/examples/cocotb-hello/) if available.
 
 ## Stretch
 

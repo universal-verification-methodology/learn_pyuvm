@@ -9,7 +9,7 @@
       "prompt": "This offline module’s main practice surface is…",
       "choices": [
         "Only the browser tools index",
-        "A real cocotb/pyuvm Makefile run in the legacy course tree",
+        "A real cocotb/pyuvm Makefile run in this module’s examples",
         "Editing IEEE standards",
         "PowerPoint alone"
       ],
@@ -19,7 +19,7 @@
     {
       "id": "q2",
       "type": "multiple_choice",
-      "prompt": "A good first offline target in the legacy tree is…",
+      "prompt": "A good first offline target in the in-course hello is…",
       "choices": [
         "A full chip SoC farm",
         "module1 cocotb and_gate (make SIM=verilator TEST=test_and_gate)",
@@ -42,7 +42,7 @@
       "prompt": "Before make, you typically…",
       "choices": [
         "Delete Accellera UVM",
-        "Activate the legacy .venv so cocotb-config is available",
+        "Activate a project venv so cocotb-config is available",
         "Disable Verilator permanently",
         "Only open the wrap module"
       ],

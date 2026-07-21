@@ -5,7 +5,7 @@
 Practice with local Python + cocotb + pyuvm (+ Verilator or other).
 
 - Prompts under each `moduleNN-*/EXAMPLES.md`
-- Full examples in [`../learn_uvm_pyuvm/`](../learn_uvm_pyuvm/)
+- Full examples in [`../../learn_cocotb/examples/cocotb-hello/`](../../learn_cocotb/examples/cocotb-hello/)
 - Self-check: `./scripts/module.sh NN --check`
 - Module 10 is **offline-only**
 
@@ -21,6 +21,6 @@ Practice with local Python + cocotb + pyuvm (+ Verilator or other).
 
 1. Intro + install cocotb/pyuvm
 2. Browser sketch for the idea, then Track A for fidelity (or either alone)
-3. Shared UVM-role modules via sketches + legacy examples
+3. Shared UVM-role modules via sketches + course examples
 4. Module 10 offline Makefile run
 5. Wrap, then continue on the syllabus ladder (or revisit weak labs)

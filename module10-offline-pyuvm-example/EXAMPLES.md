@@ -1,20 +1,14 @@
 # Module 10 examples — Run a pyuvm example
 
-Offline only (Track A). Follow [`../learn_uvm_pyuvm/`](../learn_uvm_pyuvm/).
+Offline only (Track A). Start with the sibling cocotb hello:
 
-## Local sketch
-
-```text
-examples/offline_sketch/
-└── offline.txt   # intended flow reminder
-```
+[`../../learn_cocotb/examples/cocotb-hello/`](../../learn_cocotb/examples/cocotb-hello/)
 
 ## Prompt
 
 ```bash
-cd courses/learn_uvm_pyuvm
-export PATH="$PWD/.venv/bin:$PATH"   # or: source .venv/bin/activate
-cd module1/tests/cocotb_tests
+cd courses/learn_cocotb/examples/cocotb-hello/tests
+# optional: source a venv with cocotb installed
 make SIM=verilator TEST=test_and_gate
 ```
 

@@ -21,7 +21,7 @@ python3 trigger_timeline.py
 
 1. Restate **RisingEdge**, **Timer**, **First**, and **Combine** in one sentence each.
 2. Sketch a tiny async test that waits one rising edge, then a 25 ns timer.
-3. Point to `await RisingEdge` / `Timer` usage in [`../learn_uvm_pyuvm/module1/tests/cocotb_tests/`](../learn_uvm_pyuvm/module1/tests/cocotb_tests/) if that tree is available.
+3. Point to `await RisingEdge` / `Timer` usage in [`../../learn_cocotb/examples/cocotb-hello/module1/tests/cocotb_tests/`](../../learn_cocotb/examples/cocotb-hello/module1/tests/cocotb_tests/) if that tree is available.
 
 ## Stretch (optional)
 

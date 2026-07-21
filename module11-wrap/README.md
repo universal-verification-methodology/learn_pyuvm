@@ -8,7 +8,7 @@
 
 - Sketch a Python async TB and map cocotb triggers / DUT handles
 - Map cocotb/pyuvm roles onto SV UVM (phases, factory, agent, config, scoreboard)
-- Run at least one offline pyuvm example from the legacy course
+- Run at least one offline pyuvm example from the in-course hello
 - Compare this path to **learn_uvm2017** and know when each fits
 
 ## Dual-track recap

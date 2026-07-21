@@ -12,7 +12,7 @@ After this module you can explain and practice the ideas taught by **`cocotb-tri
 
 ### Track A — Real cocotb / pyuvm (hands-on)
 
-1. Open [EXAMPLES.md](EXAMPLES.md) and work the prompts (often against [`../learn_uvm_pyuvm/`](../learn_uvm_pyuvm/)).
+1. Open [EXAMPLES.md](EXAMPLES.md) and work the prompts (often against [`../../learn_cocotb/examples/cocotb-hello/`](../../learn_cocotb/examples/cocotb-hello/)).
 2. Complete [CHECKLIST.md](CHECKLIST.md) with real cocotb/pyuvm notes when useful.
 3. Optional self-check: `./scripts/module.sh 02 --check` (from course root).
 

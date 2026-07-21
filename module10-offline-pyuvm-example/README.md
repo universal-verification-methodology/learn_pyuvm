@@ -6,18 +6,17 @@
 
 ## Outcomes
 
-After this module you can **build and run** a pyuvm (or cocotb) example offline (not in the browser).
+After this module you can **build and run** a cocotb (and later pyuvm) example offline (not in the browser).
 
 ## Practice surface (Track A only)
 
-1. Open the legacy course: [`../learn_uvm_pyuvm/`](../learn_uvm_pyuvm/).
-2. Follow that repo’s README / module scripts for a small pyuvm + Verilator (or other) example.
-3. Capture the command line you used and the pass/fail result in your notes.
+1. Open the sibling cocotb hello: [`../../learn_cocotb/examples/cocotb-hello/`](../../learn_cocotb/examples/cocotb-hello/).
+2. From `tests/`, run `make SIM=verilator TEST=test_and_gate`.
+3. Capture the command line and pass/fail; check off [CHECKLIST.md](CHECKLIST.md).
 
 ```bash
-# Typical shape (exact targets vary by legacy module):
-cd courses/learn_uvm_pyuvm
-# … see scripts/ and module READMEs …
+cd courses/learn_cocotb/examples/cocotb-hello/tests
+make SIM=verilator TEST=test_and_gate
 ```
 
 ## Track B
@@ -32,17 +31,3 @@ Optional: [`tb-vs-uvm-map`](https://universal-verification-methodology.github.io
 | Transcript | [transcript.md](transcript.md) |
 | Quiz | [quiz.json](quiz.json) |
 | Slides / video | `slides.pptx` · `slides.pdf` · `video.mp4` (module-slides) |
-
-## Files
-
-```
-module10-offline-pyuvm-example/
-├── README.md
-├── CHECKLIST.md
-├── EXAMPLES.md
-├── examples/offline_sketch/
-├── outline.yaml
-├── transcript.md
-├── quiz.json
-└── assets/
-```

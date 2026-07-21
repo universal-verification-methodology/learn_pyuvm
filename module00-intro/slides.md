@@ -30,7 +30,7 @@ Python can drive chips too
 ## Set up the real cocotb track
 - Install Python three, cocotb, and pyuvm
 - Verilator is a common free simulator choice
-- Open the legacy offline course tree linked from this repo, it holds runnable examples
+- Open the in-course hello linked from this repo, it holds runnable examples
 - Confirm you can run one tiny cocotb or pyuvm test once
 - Module ten in this course is the dedicated offline run
 
